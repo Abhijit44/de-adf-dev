@@ -1,0 +1,16 @@
+{
+	"name": "azure-adf-abhi-test",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "westus3",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "fcec32fa-3384-4fd2-8d67-0db19f4cccfc",
+		"tenantId": "0fbc5036-b2a5-4f20-b1a9-6a51b4c11fe5"
+	}
+}
